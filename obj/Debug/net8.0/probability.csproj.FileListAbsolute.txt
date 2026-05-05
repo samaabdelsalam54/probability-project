@@ -1,0 +1,14 @@
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\bin\Debug\net8.0\probability.exe
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\bin\Debug\net8.0\probability.deps.json
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\bin\Debug\net8.0\probability.runtimeconfig.json
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\bin\Debug\net8.0\probability.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\bin\Debug\net8.0\probability.pdb
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\probability.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\probability.AssemblyInfoInputs.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\probability.AssemblyInfo.cs
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\probability.csproj.CoreCompileInputs.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\probability.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\refint\probability.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\probability.pdb
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\probability.genruntimeconfig.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\probability\obj\Debug\net8.0\ref\probability.dll
